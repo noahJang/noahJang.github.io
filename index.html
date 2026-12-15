@@ -5,8 +5,6 @@
   [ ] Add your LinkedIn, ORCID, Google Scholar, and GitHub URLs in PROFILE LINKS.
       Replace each example URL, then remove the surrounding comment to show it.
   [ ] Update the date in DOCUMENT HEADER when you update your CV.
-  [ ] Keep Seoyoon_Jang_CV.pdf in the same folder as index.html.
-      If you rename the PDF, update the Download CV link's href and download.
 
   All styling is in the <style> block below; no build step is required.
   Search for SECTION: to jump to a CV section.
@@ -18,7 +16,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Seoyoon Jang — MIT EECS Ph.D. candidate researching hardware security, cryptographic ASICs, post-quantum authentication, and privacy-preserving computation."
+      content="Seoyoon Jang — MIT EECS Ph.D. candidate researching hardware security, cryptographic ASICs, post-quantum authentication, privacy-preserving computation, and hardware-rooted security for agentic AI."
     />
     <meta name="theme-color" content="#ffffff" />
     <title>Seoyoon Jang | Hardware Security &amp; Integrated Circuits</title>
@@ -552,13 +550,8 @@
           <a href="https://orcid.org/0009-0006-4955-4778">ORCID</a>
           <a href="https://scholar.google.com/citations?user=mKx47cgAAAAJ&hl=en&authuser=1">Google Scholar</a>
           <!-- TODO: replace YOUR-USERNAME with your GitHub username. -->
-          <!-- <a href="https://github.com/YOUR-USERNAME">GitHub</a> -->
+          <!-- <a href="https://github.com/noahJang">GitHub</a> -->
         </div>
-        <!-- Keep the PDF beside index.html. Relative paths work on GitHub Pages and project repositories. -->
-        <a class="cv-link" href="./Seoyoon_Jang_CV_public.pdf" download="Seoyoon_Jang_CV_public.pdf">
-          Download CV
-          <small>PDF</small>
-        </a>
         <!-- SECTION NAVIGATION -->
         <nav aria-label="CV sections">
           <ol>
@@ -635,7 +628,7 @@
         <!-- DOCUMENT HEADER: update the CV date here. -->
         <div class="document-header">
           <span>HARDWARE SECURITY / INTEGRATED CIRCUITS</span>
-          <span>CV · OCT 2026</span>
+          <span>CV · DEC 2026</span>
         </div>
         <!-- SECTION: Research focus -->
         <section id="about" aria-labelledby="about-title">
@@ -651,8 +644,8 @@
               in the <a href="https://eecsg.mit.edu">Energy-Efficient Circuits and Systems Group</a>.
             </p>
             <p>
-              I design hardware security architectures for post-quantum and privacy-preserving
-              computation, from protocols and lattice-arithmetic datapaths to side-channel and fault
+              I design hardware security architectures for post-quantum, privacy-preserving, and
+              agentic-AI systems, from protocols and lattice-arithmetic datapaths to side-channel and fault
               countermeasures, silicon bring-up, and security evaluation.
             </p>
           </div>
@@ -664,10 +657,16 @@
             complemented by graduate coursework and projects in processor microarchitecture,
             parallel computing, and system-level C/CUDA programming.
           </p>
+          <p>
+            My emerging direction is hardware-rooted security for multi-agent AI systems: building on
+            silicon-proven post-quantum signing hardware to authorize the actions of edge AI agents,
+            with robustness to adaptive attackers who know the defense.
+          </p>
           <div class="research-areas">
             <span>Cryptographic ASICs</span>
             <span>Hardware security</span>
             <span>Encrypted inference</span>
+            <span>Agentic AI security</span>
             <span>Biomedical systems</span>
           </div>
         </section>
@@ -677,6 +676,25 @@
             <span class="section-no">02</span>
             <h2 id="research-title">Research experience</h2>
           </div>
+          <article class="entry">
+            <h3>Hardware-enforced post-quantum authorization for multi-agent AI systems</h3>
+            <p class="meta">
+              MIT · Research Assistant
+              <span class="date">Fall 2026–Present</span>
+            </p>
+            <ul>
+              <li>
+                Investigating security failures specific to multi-agent AI systems, including
+                misalignment that spreads between agents and adaptive attacks that evade
+                activation-level monitors.
+              </li>
+              <li>
+                Developing a hardware-rooted, post-quantum authorization approach for edge AI agents
+                that builds on the silicon-proven PQC datapath of
+                <a href="#c1">[C1]</a>.
+              </li>
+            </ul>
+          </article>
           <article class="entry">
             <h3>Post-quantum fuzzy identity-based encryption coprocessor</h3>
             <p class="meta">
@@ -714,12 +732,10 @@
                 <strong>0.16–0.33 mJ/PBS</strong>
                 for encrypted biometric matching and inference directly on ciphertext with no
                 raw-data exposure, deployed between hospital servers and body area networks (BANs).
-                <a href="#s1">[S1]</a>
               </li>
               <li>
                 Characterized the encrypted-inference datapath under fault injection. Taped out May
-                2026.
-                <a href="#s1">[S1]</a>
+                2026; manuscript under review.
               </li>
               <li>
                 In the IP patent process through MIT Technology Licensing Office.
@@ -755,7 +771,7 @@
               </li>
               <li>
                 Performed chip bring-up and evaluation with Opal Kelly FPGA and custom PCB;
-                demonstrated live silicon at the ISSCC 2025 Student Research Preview.
+                demonstrated live silicon at the ISSCC 2026 Student Research Preview (Poster Award).
               </li>
               <li>
                 Extended version under review at IEEE JSSC as first author; in the IP patent process
@@ -887,7 +903,7 @@
                 , S. Jeon*, K. Shin, D. Lee, et al.
               </p>
               <p class="venue">
-                Asia and South Pacific Design Automation Conference (ASP-DAC), 2024 · Equal first
+                Asia and South Pacific Design Automation Conference (ASP-DAC), 2025 · Equal first
                 author
               </p>
             </div>
@@ -901,7 +917,7 @@
                 , S. Park, and D. Jeon
               </p>
               <p class="venue">
-                Asia and South Pacific Design Automation Conference (ASP-DAC), 2024 · First author
+                Asia and South Pacific Design Automation Conference (ASP-DAC), 2025 · First author
               </p>
             </div>
           </article>
@@ -1024,6 +1040,11 @@
             <h2 id="awards-title">Fellowships & awards</h2>
           </div>
           <div class="compact-entry">
+            <h3>ISSCC Student Research Preview Poster Award</h3>
+            <p>IEEE International Solid-State Circuits Conference (ISSCC) 2026</p>
+            <p class="meta">Announced December 2026</p>
+          </div>
+          <div class="compact-entry">
             <h3>NAE Grand Challenge Vest Fellowship</h3>
             <p>Security section · Nominated by MIT EECS</p>
             <p class="meta">Spring 2026</p>
@@ -1059,7 +1080,7 @@
             </div>
             <div>
               <dt>Languages</dt>
-              <dd>C, C++, CUDA, Python, Perl, Go, Verilog/SystemVerilog, Tcl, MATLAB.</dd>
+              <dd>C, C++, CUDA, Python, Perl, Go, Rust, Verilog/SystemVerilog, Tcl, MATLAB.</dd>
             </div>
             <div>
               <dt>Design & verification</dt>
@@ -1092,9 +1113,9 @@
                 , et al.
               </p>
               <p class="venue">
-                MIT Technology Licensing Office · Case No. 27469 · Accepted August 2026
+                MIT Technology Licensing Office · Case No. 27469J · Disclosed August 2026
               </p>
-              <p class="pub-note">Under evaluation for patent filing.</p>
+              <p class="pub-note">U.S. non-provisional patent application in preparation.</p>
             </div>
           </article>
           <article class="publication" id="d2">
@@ -1106,8 +1127,9 @@
                 , et al.
               </p>
               <p class="venue">
-                MIT Technology Licensing Office · Case No. 27502 · Accepted September 2026
+                MIT Technology Licensing Office · Case No. 27502 · Disclosed September 2026
               </p>
+              <p class="pub-note">U.S. provisional patent application in preparation.</p>
             </div>
           </article>
           <article class="publication" id="p1">
@@ -1161,7 +1183,7 @@
               <a href="#c1">[C1]</a>
             </li>
             <li>
-              <strong>ISSCC 2025 · Student Research Preview</strong>
+              <strong>ISSCC 2026 · Student Research Preview · Poster Award</strong>
               <br />
               28 nm PQC cryptoengine with live silicon demonstration.
             </li>
